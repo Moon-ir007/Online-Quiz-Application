@@ -18,4 +18,4 @@ A lightweight, interactive web application that allows users to test their gener
 output:
 
 
-<img width="719" height="1280" alt="WhatsApp Image 2026-12-01 at 12 13 06 AM" src="https://github.com/user-attachments/assets/bb202a70-7333-4c22-a672-926ed789c0f4" />
+<img width="200" height="600" alt="WhatsApp Image 2026-12-01 at 12 13 06 AM" src="https://github.com/user-attachments/assets/bb202a70-7333-4c22-a672-926ed789c0f4" />
